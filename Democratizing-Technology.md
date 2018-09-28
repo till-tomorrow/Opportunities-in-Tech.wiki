@@ -21,6 +21,12 @@ Hacktoberfest is a month-long celebration of open source software. Participate i
 
 [Website](https://www.googlesciencefair.com/)
 
+If you’re 13-18 years old, we’d love for you to join us in sharing your best ideas with the world.
+
+> It’s easy to get started
+>
+> You can go solo or grab some friends.
+
 
 
   
