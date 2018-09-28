@@ -1,4 +1,4 @@
-# OPPORTUNITUES IN TECH
+# OPPORTUNITIES IN TECH
 
 This is a one stop solution for problems faced by people agitating to find opportunities in tech!
 
