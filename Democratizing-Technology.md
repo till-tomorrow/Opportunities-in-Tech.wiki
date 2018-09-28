@@ -10,3 +10,8 @@ This is a one stop solution for problems faced by people agitating to find oppor
 > 'What Inspires Me?' 
 >
 > The winning doodle will be showcased on www.google.co.in page and the winner will win loads of prizes.
+
+## 2. HACKTOBERFEST
+
+[Website](https://hacktoberfest.digitalocean.com/)
+
