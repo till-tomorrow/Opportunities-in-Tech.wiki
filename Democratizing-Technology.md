@@ -15,3 +15,14 @@ This is a one stop solution for problems faced by people agitating to find oppor
 
 [Website](https://hacktoberfest.digitalocean.com/)
 
+Hacktoberfest is a month-long celebration of open source software. Participate in the online event and win a limited edition T-shirt!
+
+
+
+
+
+  
+
+
+
+ 
