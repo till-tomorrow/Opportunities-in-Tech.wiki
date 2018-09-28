@@ -1,8 +1,8 @@
 # OPPORTUNITIES IN TECH
 
-This is a one stop solution for problems faced by people agitating to find opportunities in tech!
+This is a one-stop solution for problems faced by people agitating to find opportunities in tech!
 
-## 1. DOODLE FOR GOOGLE
+## 1. DOODLE 4 GOOGLE
 
 [Doodle for Google 2018](https://doodles.google.co.in/d4g/?utm_source=google&utm_medium=hpp&utm_campaign=sept-28)
 
