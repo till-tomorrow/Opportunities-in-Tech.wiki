@@ -1,0 +1,12 @@
+# OPPORTUNITUES IN TECH
+
+This is a one stop solution for problems faced by people agitating to find opportunities in tech!
+
+## 1. DOODLE FOR GOOGLE
+
+[Doodle for Google 2018](https://doodles.google.co.in/d4g/?utm_source=google&utm_medium=hpp&utm_campaign=sept-28)
+
+`Students in Class 1-10 are invited to take part in the 2018 Doodle 4 Google contest, and create an uplifting doodle that tells the world "What inspires me?." From crayons to clay, graphic design, young artists can utilize any materials to bring their creation to life. Like all Google Doodles, each doodle must incorporate the letters G-o-o-g-l-e. One national winner will receive INR 500,000 college scholarship, INR 200,000 technology package for their school, and the winning doodle will be showcased on www.google.co.in on 14th November 2018. The contest is open for entries from August 13th to October 6th, 2018 – only 8 short weeks!`
+> 'What Inspires Me?' 
+>
+> The winning doodle will be showcased on www.google.co.in page and the winner will win loads of prizes.
