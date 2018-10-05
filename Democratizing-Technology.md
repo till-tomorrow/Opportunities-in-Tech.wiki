@@ -27,6 +27,20 @@ If you’re 13-18 years old, we’d love for you to join us in sharing your best
 >
 > You can go solo or grab some friends.
 
+## 4. Microsoft Intership for Students
+
+[Website](https://careers.microsoft.com/us/en/job/475700/Internship-opportunities-for-students-recent-graduates-Software-Engineering)
+
+Do you want to work on a meaningful and impactful project and make a difference? 
+
+>Are you willing to learn from others and open to new ideas? 
+
+>Do you want to support others to succeed and operate in a highly-collaborative and global environment? 
+
+>If this sounds like you, Microsoft would like to invite you to come join us as you are, where you can find more than just a job.   
+
+>Read on to learn more about opportunities and apply online.  
+
 
 
   
