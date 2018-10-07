@@ -41,6 +41,11 @@ Do you want to work on a meaningful and impactful project and make a difference?
 
 >Read on to learn more about opportunities and apply online.  
 
+## 7. Twitter University Application for 2019 Internships and Full-Time Roles
+
+[Website](https://careers.twitter.com/en/work-for-twitter/201808/2019-university-application-full-time-internship.html)
+
+Application for students seeking internships or full time roles at Twitter
 
 
   
